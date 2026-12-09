@@ -42,3 +42,6 @@ WHERE TRIM(genre_value) NOT IN ('', '\N');
 SELECT *
 FROM schema_clean.genres
 ORDER BY genre_name;
+
+select Count(people) 
+FROM cenima

@@ -14,8 +14,8 @@ _List each teammate, then record who held each role every sprint._
 | 02     |  Andrea       | Nicole       | David     |
 | 03     |       Nicole  | David        | Andrea    |
 | 04     | David         | Andrea       | Nicole    |
-| 05 | | | |
-| 06 | | | |
+| 05     |  Nicole       | David        | Andrea    |
+| 06     |Andrea         | Nicole       | David     |
 
 
 
