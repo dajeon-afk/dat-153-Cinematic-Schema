@@ -36,11 +36,12 @@ SELECT
     ROW_NUMBER() OVER (ORDER BY imdb_id)::integer AS movie_id,
     imdb_id,
     title,
-    NULL::date AS release_date,
     release_year,
     runtime,
     genres
-FROM valid_titles;
+FROM valid_titles
+WHERE release_year BETWEEN 2020
+    AND EXTRACT(YEAR FROM CURRENT_DATE);
 
 CREATE UNIQUE INDEX ON schema_clean.movies (movie_id);
 CREATE UNIQUE INDEX ON schema_clean.movies (imdb_id);
